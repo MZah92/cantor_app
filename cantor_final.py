@@ -464,7 +464,7 @@ st.markdown(
 # =========================
 # Anzahl Zeilen / Stellen
 # =========================
-st.subheader("Darstellung")
+
 new_n = st.slider(
     "Anzahl der Zeilen und sichtbaren Dezimalstellen",
     min_value=4,
@@ -898,7 +898,7 @@ st.markdown(
     """
     <div class="tiny" style="margin-top: 1rem;">
         Didaktische Vereinfachung: Die Simulation zeigt einen endlichen Ausschnitt.
-        Für die zweite Runde werden alle Zahlen nur visuell um eine zufällige Nachkommastelle verlängert;
+        Für die zweite Runde werden alle Zahlen nur visuell um eine zufällige Nachkommastelle verlängert.
         Cantors eigentliches Argument arbeitet mit unendlichen Dezimalentwicklungen.
     </div>
     """,
