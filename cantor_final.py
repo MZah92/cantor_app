@@ -710,14 +710,14 @@ with left:
     for i, row in enumerate(rows_to_render):
         if st.session_state.round == 1:
             if st.session_state.added_to_list and i == n:
-                label_html = '<span class="row-label added1">neu₁:</span>'
+                label_html = '<span class="row-label added1">n₁:</span>'
             else:
                 label_html = f'<span class="row-label">{i+1}:</span>'
         else:
             if i == n:
-                label_html = '<span class="row-label added1">neu₁:</span>'
+                label_html = '<span class="row-label added1">n₁:</span>'
             elif st.session_state.added_round2_to_list and i == n + 1:
-                label_html = '<span class="row-label added2">neu₂:</span>'
+                label_html = '<span class="row-label added2">n₂:</span>'
             else:
                 label_html = f'<span class="row-label">{i+1}:</span>'
 
